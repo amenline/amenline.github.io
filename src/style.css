@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* ------------------------
+   Design tokens (themes)
+   ------------------------ */
+:root{
+  --bg: #0b1220;
+  --panel: #071018;
+  --text: #c7f9d5;
+  --muted: #9aa6a6;
+  --accent: #7df9a6;
+  --cursor: #7df9a6;
+  --prompt: #6ee7b7;
+  --yellow: #facc15;
+  --glass: rgba(255,255,255,0.03);
+}
+
+.theme-light {
+  --bg: #f8fafc;
+  --panel: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #2563eb;
+  --cursor: #2563eb;
+  --prompt: #0ea5a4;
+  --yellow: #b45309;
+  --glass: rgba(0,0,0,0.03);
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+.cursor-blink { animation: blink 1s step-start infinite; }
+
+.terminal-panel { background-color: var(--panel); color: var(--text); }
+
